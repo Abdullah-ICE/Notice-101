@@ -1,0 +1,136 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "09:45:00",
+      "is_read": false,
+      "attachment_url": null
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "11:59:59",
+      "is_read": true,
+      "attachment_url": null
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "is_read": false,
+      "attachment_url": "https://example.com/exam-guidelines"
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "is_read": true,
+      "attachment_url": null
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "is_read": true,
+      "attachment_url": "https://example.com/recordings/english"
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত হয়েছে",
+      "body_en": "The final term exam routine is now published. Check your subject dates and room numbers carefully.",
+      "body_bn": "চূড়ান্ত পরীক্ষার রুটিন প্রকাশিত হয়েছে। আপনার বিষয়ের তারিখ ও কক্ষ নম্বর ভালোভাবে দেখে নিন।",
+      "published_at": "2 h ago",
+      "is_read": false,
+      "attachment_url": "https://example.com/exam-routine.pdf"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যুক্ত হয়েছে",
+      "body_en": "A special Physics problem-solving live session has been added for Friday at 7 PM.",
+      "body_bn": "শুক্রবার সন্ধ্যা ৭টায় পদার্থবিজ্ঞানের বিশেষ সমস্যা সমাধান লাইভ ক্লাস যুক্ত করা হয়েছে।",
+      "published_at": "Yesterday",
+      "is_read": false,
+      "attachment_url": null
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "বেতন পরিশোধের অনুস্মারক",
+      "body_en": "Monthly tuition fee due date is this Thursday. Please complete payment on time to avoid late charges.",
+      "body_bn": "মাসিক বেতন পরিশোধের শেষ তারিখ এই বৃহস্পতিবার। বিলম্ব ফি এড়াতে সময়মতো পরিশোধ করুন।",
+      "published_at": "Sun",
+      "is_read": true,
+      "attachment_url": null
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Chemistry quiz syllabus",
+      "title_bn": "রসায়ন কুইজের সিলেবাস",
+      "body_en": "Chapters 3 and 4 (Chemical Bonding and Periodic Table) will be covered in Sunday's weekly quiz.",
+      "body_bn": "রবিবারের সাপ্তাহিক কুইজে অধ্যায় ৩ ও ৪ (রাসায়নিক বন্ধন ও পর্যায় সারণি) অন্তর্ভুক্ত থাকবে।",
+      "published_at": "2 d ago",
+      "is_read": false,
+      "attachment_url": null
+    },
+    {
+      "id": "n_010",
+      "category": "classes",
+      "title_en": "Biology lecture notes uploaded",
+      "title_bn": "জীববিজ্ঞান লেকচার নোট আপলোড হয়েছে",
+      "body_en": "Annotated slides and summary notes from today's Cell Division class are ready for download.",
+      "body_bn": "আজকের কোষ বিভাজন ক্লাসের স্লাইড ও সংক্ষিপ্ত নোট ডাউনলোডের জন্য প্রস্তুত।",
+      "published_at": "3 d ago",
+      "is_read": true,
+      "attachment_url": "https://example.com/bio-notes.pdf"
+    },
+    {
+      "id": "n_011",
+      "category": "general",
+      "title_en": "Study group registration open",
+      "title_bn": "স্টাডি গ্রুপ নিবন্ধন চলছে",
+      "body_en": "Join peer study circles for Math and ICT before seats fill up this week.",
+      "body_bn": "এই সপ্তাহে আসন পূর্ণ হওয়ার আগেই গণিত ও আইসিটি স্টাডি গ্রুপে যোগ দিন।",
+      "published_at": "4 d ago",
+      "is_read": true,
+      "attachment_url": null
+    },
+    {
+      "id": "n_012",
+      "category": "exams",
+      "title_en": "Model Test 1 results out",
+      "title_bn": "মডেল টেস্ট ১-এর ফলাফল প্রকাশিত",
+      "body_en": "Your Model Test 1 scorecard and solution sheet are now available in the portal.",
+      "body_bn": "মডেল টেস্ট ১-এর স্কোরকার্ড ও সমাধান পত্র এখন পোর্টালে পাওয়া যাচ্ছে।",
+      "published_at": "5 d ago",
+      "is_read": true,
+      "attachment_url": "https://example.com/results"
+    }
+  ]
+}
