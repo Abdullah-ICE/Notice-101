@@ -33,6 +33,22 @@ flutter test
 - Add widget and golden tests covering all states in light/dark mode and EN/BN.
 - Wire attachment links with `url_launcher`.
 
+## Screenshots & Demo
+
+Captured on an Android device (all states, EN/BN, Light/Dark, and 28s walkthrough):
+
+- **Demo recording**: [`screenshots/demo_30s.mp4`](screenshots/demo_30s.mp4) (28s — skeleton loading, in-place expand, optimistic mark-read, save-failed rollback + retry, Bangla locale, and read-state persistence across app restart)
+- **Screenshots**: [`screenshots/`](screenshots/)
+  - `01_loading_skeleton.jpeg` — 5s skeleton loading state
+  - `02_notices_list.jpeg` — Notices list (unread badges & faded read items)
+  - `03_notice_opened_in_place.jpeg` — Notice expanded in place with attachment chip
+  - `04_save_failed_rollback.jpeg` — Save failed rollback & retry snackbar
+  - `05_empty_state.jpeg` — Empty state (`No notices yet`)
+  - `06_error_state.jpeg` — Error state (`Couldn't load notices` + Retry)
+  - `07_unread_all_caught_up.jpeg` — Unread filter empty state (`You're all caught up`)
+  - `08_bangla_locale.jpeg` — Bangla (`বাংলা`) localization
+  - `09_dark_mode.jpeg` — Dark mode
+
 ## AI usage log
 
 All 11 development prompts are logged sequentially in [`prompts.txt`](prompts.txt), covering architecture planning, project setup, mock Dio API & persistence, MVVM ViewModel, UI states, debug controls, unit tests, and final brief verification.
