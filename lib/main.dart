@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app.dart';
+import 'core/theme/theme_mode_provider.dart';
 import 'features/notices/data/repositories/notice_repository_provider.dart';
 
 Future<void> main() async {
@@ -17,7 +18,10 @@ Future<void> main() async {
       path: 'assets/translations',
       fallbackLocale: const Locale('en'),
       child: ProviderScope(
-        overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+        overrides: [
+          sharedPreferencesProvider.overrideWithValue(prefs),
+          themeModeProvider.overrideWith((ref) => ThemeModeController(prefs)),
+        ],
         child: const Notice101App(),
       ),
     ),

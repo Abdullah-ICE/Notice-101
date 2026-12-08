@@ -100,9 +100,9 @@ class _DebugSwitchSheetState extends ConsumerState<DebugSwitchSheet> {
               value: isDark,
               activeThumbColor: tokens.primaryAccent,
               onChanged: (val) {
-                ref.read(themeModeProvider.notifier).state = val
-                    ? ThemeMode.dark
-                    : ThemeMode.light;
+                ref
+                    .read(themeModeProvider.notifier)
+                    .setThemeMode(val ? ThemeMode.dark : ThemeMode.light);
               },
             ),
             ListTile(
