@@ -35,4 +35,4 @@ flutter test
 
 ## AI usage log
 
-Add your prompts to `prompts.txt` or list them here before submission.
+All 11 development prompts are logged sequentially in [`prompts.txt`](prompts.txt), covering architecture planning, project setup, mock Dio API & persistence, MVVM ViewModel, UI states, debug controls, unit tests, and final brief verification.

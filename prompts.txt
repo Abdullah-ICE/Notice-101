@@ -1,0 +1,21 @@
+1. Read Assessment Brief.pdf carefully and give me an implementation plan for Flutter (iOS and Android only) using a clean MVVM architecture (data, domain, presentation).
+
+2. Go ahead and initialize the Flutter project for iOS and Android with flutter_riverpod, riverpod_annotation, go_router, dio, freezed, easy_localization, shared_preferences, and connectivity_plus.
+
+3. Set up the theme tokens (#0891B2, #E6F6FA, #0F2530, #E5484D) for both light and dark mode, spacing constants, GoRouter for the single screen, and English/Bangla translation files with no hardcoded UI text.
+
+4. Create assets/mock/notices.json with 12 English and Bangla notices (keeping the 5 starter notices from the brief) and build the domain entities, repository interface, and Freezed DTOs.
+
+5. Implement the mock API using a Dio HttpClientAdapter (GET /notices, GET /notices?filter=unread, POST /notices/{id}/read, POST /notices/read-all) with a 5-second delay, offline check, in-memory read state, and SharedPreferences persistence so read flags survive app restarts.
+
+6. Build NoticesViewModel with immutable UI state and one-off events for optimistic mark-as-read, Mark all read, double-tap protection, and rollback on save failure with a Retry snackbar.
+
+7. Build the Notices screen UI: NoticeCard with in-place expand animation, non-color unread indicators, filter chips (All, Unread with badge, plus Exams/Classes/General), pull-to-refresh, and the 5s skeleton loading, empty, "You're all caught up", and error states.
+
+8. Add a discreet debug controls bottom sheet so I can trigger fail-next-load-once, fail-next-save-once, empty response, 5s vs 0.5s delay, EN/BN switching, and dark mode without random errors. Also add swipe-to-toggle read/unread with undo and attachment chips for notices with links.
+
+9. Run build_runner for codegen and write unit tests for NoticesViewModel covering loading, empty, error, optimistic read with double-tap guard, rollback on failure, and filter chips.
+
+10. Fix the Riverpod autoDispose microtask race in the unit tests, remove unnecessary boilerplate comments across the codebase, and run dart format, flutter analyze, and flutter test.
+
+11. Double-check every requirement in Assessment Brief.pdf against the code to make sure nothing was missed.
